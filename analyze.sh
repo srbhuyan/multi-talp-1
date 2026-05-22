@@ -195,8 +195,9 @@ for dir in klee-out-*-replay-*; do
 done
 echo "$klee_dir"
 
-cov-callgraph-generator --cov-file "$klee_dir/test000001-replay/test000001.cov" --output-file test000001.covgraph.json -p .
-cov-callgraph-generator --cov-file "$klee_dir/test000002-replay/test000001.cov" --output-file test000001.covgraph.json -p .
+cov-callgraph-generator --cov-file "$klee_dir/test000001-replay/test000001.cov" --output-file xCtVR3p7.test000001.covgraph.json -p .
+cov-callgraph-generator --cov-file "$klee_dir/test000002-replay/test000001.cov" --output-file GHgs5fsH.test000001.covgraph.json -p .
+
 # TALP coverage generation - end
 fi
 
